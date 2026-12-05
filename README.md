@@ -79,6 +79,7 @@ Por exemplo, `10 - Outubro/17-10_polimorfismo/` significa: monitoria de **17/10*
 | 24/10 | Formas geométricas | [24-10_formas-geometricas](10%20-%20Outubro/24-10_formas-geometricas/) |
 | 29/10 | Produtos e carrinho | [29-10_produtos-e-carrinho](10%20-%20Outubro/29-10_produtos-e-carrinho/) |
 | 28/11 | Tratamento de exceções | [28-11_excecoes](11%20-%20Novembro/28-11_excecoes/) |
+| 05/12 | Revisão para a prova | [05-12_revisao-prova](12%20-%20Dezembro/05-12_revisao-prova/) |
 <!-- fim do índice -->
 
 ---
